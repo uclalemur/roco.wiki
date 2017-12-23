@@ -11,6 +11,3 @@ RoCo is built on the idea of modular, reusable design. Robots in RoCo are built 
 Fabricating robots requires the use of a wide range of media and tools. With RoCo, components contain composables, guidlines that tell the compiler how to convert the logical representation of robots into a wide variety of real physical outputs.
 ### Extensibility
 RoCo makes it easy for users to make their own base components or composables from scratch, allowing you customize RoCo for creating any type of robot.
-
-***
-RoCo was developed by [LEMUR](http://uclalemur.com) at UCLA

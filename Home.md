@@ -2,7 +2,7 @@
 RoCo (Robot Compiler) is an open source, extensible Python library for robot design and prototyping. It aims to allow the concurrent design of robot subsystems through the use of a modular design process.
 * [Learn about the motivation behind RoCo](test)
 * [Check our RoCo Live, a web based design tool built on Roco](test)
-* [Read the Docs](test)
+* [Read the Docs](https://github.com/uclalemur/roco/wiki/Documentation)
 
 ## The RoCo Philosophy
 ### Modularity

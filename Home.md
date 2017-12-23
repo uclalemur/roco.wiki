@@ -1,1 +1,16 @@
-RoCo is a tool which lets you design robots modularly. Specifically, it's a system that accepts a logical representation of a robot and outputs the electrical, mechanical, and code subsystems. The outputted robot's mechanical represenation is provided in the form of _______________. The electrical subsystem is output as a list of wiring instructions, that require no technical background to follow, and programmatic subsystem consists of Arduino Code, which the user can compile and upload to a board using the Arduino IDE.
+# RoCo: The Robot Compiler
+RoCo (Robot Compiler) is an open source, extensible Python library for robot design and prototyping. It aims to allow the concurrent design of robot subsystems through the use of a modular design process.
+* [Learn about the motivation behind RoCo](test)
+* [Check our RoCo Live, a web based design tool built on Roco](test)
+* [Read the Docs](test)
+
+## The RoCo Philosophy
+### Modularity
+RoCo is built on the idea of modular, reusable design. Robots in RoCo are built by combining various subcomponents, which can be built from other subcomponents themselves. RoCo components are fully parameterized allowing them to be used and reused in a wide variety of designs.
+### Generality
+Fabricating robots requires the use of a wide range of media and tools. Components contain composables, which tell the compiler how to convert the logical representation or robots into a wide variety of real physical outputs.
+### Extensibility
+RoCo makes it easy for users to make their own base components or composables from scratch, allowing you customize RoCo for creating any type of robot.
+
+***
+RoCo was developed by [LEMUR](http://uclalemur.com) at UCLA
